@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Sachit 👋
+# Hey, I'm Suyash 👋
 
 ### `> building things that work.`
 
@@ -22,10 +22,10 @@
 ## ⚡ What I Do
 
 ```
-const sachit = {
-  role: "✏️ your role",
-  education: "✏️ your education",
-  focus: ✏️ your focus,
+const suyash = {
+  role: "✏️ AI Engineer",
+  education: "✏️ B.Tech in AI and Data Science",
+  focus: ✏️ Building Things,
   philosophy: "Learn by building → Ship → Iterate",
   available: true,
 };
