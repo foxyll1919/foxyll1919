@@ -6,15 +6,11 @@
 
 <em>✏️ What you built and why it matters.</em>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-sachit--portfolio.vercel.app-1a1917?style=for-the-badge&logo=vercel&logoColor=white)](https://sachin-portfoli.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-sachit1751-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/✉️_Email-sachit1751@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+<!-- [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-YOUR--PORTFOLIO.vercel.app-1a1917?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO.vercel.app) -->
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Suyash_Pimpalshende-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suyash-pimpalshende-91bb14314)
+[![Email](https://img.shields.io/badge/✉️_Email-pimpalshendesuyash@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pimpalshendesuyash@gmail.com)
 
 <br/>
-
-<em>✏️ What you built and why it matters.</em>
-<em>✏️ What you built and why it matters.</em>
-
 </div>
 
 ---
@@ -91,11 +87,11 @@ const suyash = {
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-1a1917?style=for-the-badge&logo=vercel&logoColor=white)](https://sachit-portfolio.vercel.app)
+<!-- [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-YOUR--PORTFOLIO.vercel.app-1a1917?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO.vercel.app) -->
 [![GitHub](https://img.shields.io/badge/🐙_GitHub-foxyll1919-1a1917?style=for-the-badge&logo=github&logoColor=white)](https://github.com/foxyll1919)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-sachit1751-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/✉️_Email-sachit1751@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![Instagram](https://img.shields.io/badge/📷_Instagram-sachit2097-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sachit2097)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Suyash_Pimpalshende-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suyash-pimpalshende-91bb14314)
+[![Email](https://img.shields.io/badge/✉️_Email-pimpalshendesuyash@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pimpalshendesuyash@gmail.com)
+[![Instagram](https://img.shields.io/badge/📷_Instagram-__tfsuyashh-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_tfsuyashh)
 
 </div>
 
@@ -107,4 +103,4 @@ const suyash = {
 
 </div>
 
-<p align="center"><sub>Suyash Pimpalshende · <a href="https://www.gitskins.com/readme-generator?template=community-sachit-9ki0">Sachit</a> template by <a href="https://www.gitskins.com/creators/sachit1751-art">@sachit1751-art</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Suyash Pimpalshende</sub></p>
